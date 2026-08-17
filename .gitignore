@@ -1,0 +1,89 @@
+# ==============================
+# Python
+# ==============================
+
+__pycache__/
+*.py[cod]
+*.pyo
+
+# ==============================
+# Virtual Environment
+# ==============================
+
+.venv/
+venv/
+env/
+ENV/
+
+# ==============================
+# Environment Variables
+# ==============================
+
+.env
+.env.*
+!.env.example
+
+# ==============================
+# IDE
+# ==============================
+
+.vscode/
+.idea/
+
+# ==============================
+# Python Tools
+# ==============================
+
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# ==============================
+# Data Files
+# ==============================
+
+data/raw/*
+data/processed/*
+data/archive/*
+
+# Keep folder structure
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/archive/.gitkeep
+
+# Large datasets
+*.csv
+*.xlsx
+*.xls
+*.parquet
+
+# ==============================
+# Generated Reports
+# ==============================
+
+reports/*.csv
+reports/*.json
+reports/*.log
+
+# ==============================
+# Logs
+# ==============================
+
+*.log
+
+# ==============================
+# OS
+# ==============================
+
+.DS_Store
+Thumbs.db
+
+# ==============================
+# SQL Server
+# ==============================
+
+*.bak
+*.mdf
+*.ndf
+*.ldf

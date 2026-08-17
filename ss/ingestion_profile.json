@@ -1,0 +1,31 @@
+{
+    "source_file": "online_retail.csv",
+    "load_timestamp": "2026-08-17T13:46:48.198851",
+    "row_count": 541909,
+    "column_count": 8,
+    "columns": [
+        "InvoiceNo",
+        "StockCode",
+        "Description",
+        "Quantity",
+        "InvoiceDate",
+        "UnitPrice",
+        "CustomerID",
+        "Country"
+    ],
+    "duplicate_rows": 5268,
+    "missing_values": {
+        "InvoiceNo": 0,
+        "StockCode": 0,
+        "Description": 1454,
+        "Quantity": 0,
+        "InvoiceDate": 0,
+        "UnitPrice": 0,
+        "CustomerID": 135080,
+        "Country": 0
+    },
+    "unique_invoices": 25900,
+    "unique_products": 4070,
+    "unique_customers": 4372,
+    "countries": 38
+}
