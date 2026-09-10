@@ -1,4 +1,4 @@
-# NESMA Retail Data Engineering
+# Retail Data Engineering
 
 End-to-end retail data engineering pipeline using **Python, Pandas, SQL Server, SSMS, pyodbc, and a star-schema data warehouse**.
 
